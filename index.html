@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dream World Beauty Parlour & Academy | Bridal Makeup in Lalpur, Ranchi</title>
+<meta name="description" content="Bridal makeup, hair, skin and beauty services at Dream World Beauty Parlour & Academy, Lalpur, Ranchi. Professional beauty training courses. Open daily 10 AM to 9 PM.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Mukta:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --plum:#3a1230; --plum2:#53204a; --rose:#b8325f; --gold:#c9993f;
+  --blush:#fbeff1; --ink:#2b1a25; --muted:#6e5a66; --line:#ecd9de; --white:#fff;
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Mukta',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:var(--sans);color:var(--ink);background:var(--white);line-height:1.65;font-size:17px}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.15}
+h2{font-size:clamp(32px,5vw,46px);color:var(--plum);margin-bottom:10px}
+.lead{color:var(--muted);max-width:56ch}
+section{padding:72px 0}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(58,18,48,.97);color:#fff}
+.nav{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-family:var(--serif);font-size:22px;font-weight:600;letter-spacing:.3px}
+.nav ul{display:flex;gap:22px;list-style:none;font-size:15px}
+.nav ul a:hover{color:var(--gold)}
+.btn{display:inline-block;padding:12px 24px;border-radius:999px;font-weight:600;font-size:16px;border:2px solid transparent;cursor:pointer}
+.btn-gold{background:var(--gold);color:var(--plum)}
+.btn-gold:hover{background:#dcad52}
+.btn-line{border-color:rgba(255,255,255,.6);color:#fff}
+.btn-line:hover{background:rgba(255,255,255,.12)}
+.btn-rose{background:var(--rose);color:#fff}
+.btn-rose:hover{background:#9c274f}
+@media(max-width:760px){.nav ul{display:none}}
+
+/* hero: the arch is the memorable element */
+.hero{background:radial-gradient(1200px 500px at 80% 0,#6b2a5c 0,transparent 60%),var(--plum);color:#fff;padding:56px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(44px,7.5vw,84px);font-weight:500}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.hero p{margin:18px 0 28px;max-width:46ch;color:#ecd6e4;font-size:18px}
+.hero .hi{font-family:var(--serif);font-size:24px;color:var(--gold);margin-bottom:6px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.arch{justify-self:center;width:min(100%,340px);aspect-ratio:3/4;border:2px solid var(--gold);border-radius:999px 999px 18px 18px;padding:12px}
+.arch div{height:100%;border-radius:999px 999px 10px 10px;background:linear-gradient(180deg,#8a3a6f,#b8325f 55%,#e7a0b0);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;text-align:center;padding:24px 18px;color:#fff}
+.arch b{font-family:var(--serif);font-size:56px;line-height:1}
+.arch span{font-size:15px;margin-top:6px}
+.arch small{display:block;margin-top:12px;font-size:14px;opacity:.9}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.arch{width:min(100%,260px)}}
+
+/* services */
+.services{background:var(--blush)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:34px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px}
+.card h3{font-size:25px;color:var(--plum);margin-bottom:6px}
+.card p{color:var(--muted);font-size:15.5px}
+.card.feature{grid-column:1/-1;background:var(--plum);color:#fff;border:0;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}
+.card.feature h3{color:var(--gold);font-size:32px}
+.card.feature p{color:#ecd6e4;max-width:60ch}
+@media(max-width:640px){.card.feature{grid-template-columns:1fr}}
+
+/* academy */
+.academy .wrap{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.academy ul{list-style:none;margin:18px 0 26px}
+.academy li{padding:9px 0 9px 28px;border-bottom:1px solid var(--line);position:relative}
+.academy li::before{content:"";position:absolute;left:0;top:18px;width:12px;height:12px;border-radius:50%;background:var(--gold)}
+.panel{background:var(--blush);border-radius:18px;padding:34px;border:1px solid var(--line)}
+.panel h3{font-size:30px;color:var(--plum);margin-bottom:8px}
+@media(max-width:760px){.academy .wrap{grid-template-columns:1fr}}
+
+/* reviews */
+.reviews{background:var(--plum);color:#fff}
+.reviews h2{color:#fff}
+.score{display:flex;align-items:baseline;gap:14px;margin:6px 0 28px;flex-wrap:wrap}
+.score b{font-family:var(--serif);font-size:72px;color:var(--gold);line-height:1}
+.stars{color:var(--gold);letter-spacing:3px;font-size:20px}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.quote{border-left:3px solid var(--gold);padding:6px 0 6px 18px;font-family:var(--serif);font-size:24px;line-height:1.35}
+.quote small{display:block;font-family:var(--sans);font-size:14px;color:#d9bfd0;margin-top:8px}
+
+/* visit */
+.visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.hours{width:100%;border-collapse:collapse;margin:16px 0}
+.hours td{padding:10px 12px;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right}
+.hours tr.today{background:var(--blush);font-weight:600;color:var(--plum)}
+.badge{display:inline-block;padding:4px 14px;border-radius:999px;font-size:14px;font-weight:600;background:#e8e8e8}
+.badge.open{background:#dff3e4;color:#1d6b35}
+.badge.closed{background:#fbe1e1;color:#9a2a2a}
+.info p{margin:10px 0}
+.info a.tel{font-weight:600;color:var(--rose)}
+iframe{width:100%;height:300px;border:0;border-radius:14px;margin-top:16px;background:var(--blush)}
+@media(max-width:760px){.visit .wrap{grid-template-columns:1fr}}
+
+footer{background:#25091f;color:#cdb4c4;padding:30px 0;text-align:center;font-size:15px}
+footer .logo{color:#fff;display:block;margin-bottom:6px}
+
+.wa{position:fixed;right:16px;bottom:16px;z-index:30;background:#25d366;color:#fff;padding:13px 20px;border-radius:999px;font-weight:600;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="logo">Dream World</a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#academy">Academy</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#visit">Visit us</a></li>
+    </ul>
+    <a class="btn btn-gold" href="tel:+916201951314">Call now</a>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <div class="hi">आपकी ख़ास दिन की तैयारी, हमारे साथ</div>
+      <h1>Your best look, for <em>every</em> occasion.</h1>
+      <p>Bridal makeup, hair and skin care by trained artists at Lalpur, Ranchi. Beauty training courses are also available at our academy.</p>
+      <div class="cta">
+        <a class="btn btn-gold" href="https://wa.me/916201951314?text=Hello%20Dream%20World%2C%20I%20want%20to%20book%20an%20appointment." target="_blank" rel="noopener">Book on WhatsApp</a>
+        <a class="btn btn-line" href="#services">See services</a>
+      </div>
+    </div>
+    <div class="arch" aria-label="Rated 4.8 on Google by 434 reviewers">
+      <div>
+        <b>4.8</b>
+        <span class="stars">★★★★★</span>
+        <small>434 reviews on Google</small>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <h2>Our services</h2>
+    <p class="lead">From bridal makeup to a simple facial, everything is done by trained staff in one place.</p>
+    <div class="grid">
+      <div class="card feature">
+        <div>
+          <h3>Bridal services</h3>
+          <p>Full bridal makeup, hairstyling and draping for your wedding, engagement and reception. Book early in the wedding season so your date is reserved.</p>
+        </div>
+        <a class="btn btn-gold" href="https://wa.me/916201951314?text=Hello%2C%20I%20want%20to%20ask%20about%20bridal%20makeup." target="_blank" rel="noopener">Ask about bridal</a>
+      </div>
+      <div class="card"><h3>Party and event makeup</h3><p>Makeup for parties, functions, photoshoots and festivals.</p></div>
+      <div class="card"><h3>Hairstyling</h3><p>Blow-dry, curls, updos and styling for any occasion.</p></div>
+      <div class="card"><h3>Haircut</h3><p>Trims, layers and new cuts, for women and for men.</p></div>
+      <div class="card"><h3>Hair colour</h3><p>Global colour, highlights and touch-ups.</p></div>
+      <div class="card"><h3>Hair extensions</h3><p>Add length and volume with extensions fitted to your hair.</p></div>
+      <div class="card"><h3>Hair spa and treatments</h3><p>Deep conditioning, smoothening and care for dry or damaged hair.</p></div>
+      <div class="card"><h3>Facials and cleanup</h3><p>Skin cleanup and facials chosen for your skin type.</p></div>
+      <div class="card"><h3>Eyebrow shaping</h3><p>Threading and shaping to suit your face.</p></div>
+      <div class="card"><h3>Waxing</h3><p>Clean, hygienic waxing for face, arms and legs.</p></div>
+      <div class="card"><h3>Manicure and pedicure</h3><p>Nail care, polish and relaxing hand and foot treatments.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="academy" id="academy">
+  <div class="wrap">
+    <div>
+      <h2>Learn beauty at Dream World Academy</h2>
+      <p class="lead">Want to build a career in beauty? Our academy trains students in the same skills our salon uses every day.</p>
+      <ul>
+        <li>Bridal and party makeup</li>
+        <li>Hair styling and hair care</li>
+        <li>Skin care, facials and cleanup</li>
+        <li>Practical training with live demonstrations</li>
+      </ul>
+      <a class="btn btn-rose" href="https://wa.me/916201951314?text=Hello%2C%20I%20want%20to%20know%20about%20the%20academy%20courses." target="_blank" rel="noopener">Ask about courses</a>
+    </div>
+    <div class="panel">
+      <h3>Course details</h3>
+      <p>Fees, batch timings and course duration depend on the course you pick. Call or message us and we will share the current details.</p>
+      <p style="margin-top:14px"><a class="tel" style="font-weight:600;color:var(--rose)" href="tel:+916201951314">+91 62019 51314</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <h2>What clients say</h2>
+    <div class="score"><b>4.8</b><div><div class="stars">★★★★★</div><div>Based on 434 Google reviews</div></div></div>
+    <div class="quotes">
+      <div class="quote">“Quality service at reasonable and affordable price.”<small>Google review, 5 stars</small></div>
+      <div class="quote">“Ur hands are top blessed.”<small>Google review, 5 stars</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="info">
+      <h2>Visit us</h2>
+      <p><strong>Dream World Beauty Parlour &amp; Academy</strong><br>
+      Hariom Tower, Ground floor LL, 17, Circular Rd,<br>Lalpur, Ranchi, Jharkhand 834001</p>
+      <p>Phone: <a class="tel" href="tel:+916201951314">+91 62019 51314</a></p>
+      <div class="cta" style="margin-top:16px">
+        <a class="btn btn-rose" href="tel:+916201951314">Call now</a>
+        <a class="btn btn-line" style="border-color:var(--plum);color:var(--plum)" href="https://www.google.com/maps/search/?api=1&query=Dream+World+Beauty+Parlour+%26+Academy+Hariom+Tower+Lalpur+Ranchi" target="_blank" rel="noopener">Get directions</a>
+      </div>
+      <iframe title="Map to Dream World Beauty Parlour & Academy" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://maps.google.com/maps?q=Dream+World+Beauty+Parlour+%26+Academy+Hariom+Tower+Lalpur+Ranchi&output=embed"></iframe>
+    </div>
+    <div>
+      <h2>Opening hours</h2>
+      <span id="status" class="badge">Checking…</span>
+      <table class="hours" id="hours">
+        <tr data-d="6"><td>Saturday</td><td>10 AM – 9 PM</td></tr>
+        <tr data-d="0"><td>Sunday</td><td>10 AM – 9 PM</td></tr>
+        <tr data-d="1"><td>Monday</td><td>10 AM – 9 PM</td></tr>
+        <tr data-d="2"><td>Tuesday</td><td>10 AM – 9 PM</td></tr>
+        <tr data-d="3"><td>Wednesday</td><td>10 AM – 9 PM</td></tr>
+        <tr data-d="4"><td>Thursday</td><td>10 AM – 9 PM</td></tr>
+        <tr data-d="5"><td>Friday</td><td>10 AM – 9 PM</td></tr>
+      </table>
+      <p class="lead">Open all seven days. Walk-ins are welcome, but bridal bookings need an appointment.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="logo">Dream World Beauty Parlour &amp; Academy</span>
+    Lalpur, Ranchi · Open daily 10 AM – 9 PM
+    <div style="margin-top:8px">© <span id="yr"></span> Dream World. All rights reserved.</div>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/916201951314?text=Hello%20Dream%20World%2C%20I%20want%20to%20book%20an%20appointment." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">WhatsApp</a>
+
+<script>
+(function(){
+  // Use Indian time so the status is right for visitors anywhere
+  var now = new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Kolkata'}));
+  var d = now.getDay(), h = now.getHours() + now.getMinutes()/60;
+  var rows = document.querySelectorAll('#hours tr');
+  for (var i=0;i<rows.length;i++){ if (+rows[i].getAttribute('data-d') === d) rows[i].className = 'today'; }
+  var s = document.getElementById('status');
+  var open = h >= 10 && h < 21;
+  s.textContent = open ? 'Open now · closes 9 PM' : 'Closed now · opens 10 AM';
+  s.className = 'badge ' + (open ? 'open' : 'closed');
+  document.getElementById('yr').textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
